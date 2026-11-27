@@ -64,6 +64,7 @@ To save the world from creating user accounts and installing software applicatio
 * [Whisper Web](https://whisperweb.dev/) - Transcribe audio and video to text in the browser with OpenAI's Whisper. Runs on-device, no login, 100+ languages.
 * [Vizz.fm](https://vizz.fm) - Browser-based music visualizer with customizable scenes and presets.
 * [Slant it](https://slantit.app) - Create catchy 3D product videos from screen recordings in few minutes.
+* [YapCam Teleprompter](https://yapcam.cc/teleprompter) - Teleprompter that scrolls your script as you read it aloud and waits when you pause, using the browser's own speech recognition, or scrolls at a speed you set. Mirror mode for teleprompter glass, and the script stays in your browser. Following your voice needs Chrome, Edge or Safari; Firefox only gets the fixed speed.
 
 
 ### Business and Finance
